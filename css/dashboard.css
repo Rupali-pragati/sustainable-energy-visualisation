@@ -1,0 +1,42 @@
+body{
+font-family:Segoe UI;
+background:#f4f6fb;
+margin:0;
+}
+
+.header{
+text-align:center;
+background:white;
+padding:25px;
+border-bottom:1px solid #ddd;
+}
+
+.filter-panel{
+text-align:center;
+padding:15px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+padding:30px;
+}
+
+.chart{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+#tooltip{
+position:absolute;
+background:#222;
+color:white;
+padding:6px 10px;
+border-radius:5px;
+font-size:12px;
+opacity:0;
+pointer-events:none;
+}
